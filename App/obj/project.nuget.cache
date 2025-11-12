@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "CrEw12HlYMk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\cherif\\OneDrive\\Documents\\Cour ISM\\L3\\S1\\CoursCSharp\\eval2\\App\\App\\App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\cherif\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\8.0.0\\microsoft.extensions.dependencyinjection.8.0.0.nupkg.sha512",
+    "C:\\Users\\cherif\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
